@@ -2,5 +2,5 @@
 *.o
 
 # Ignore all executables and binaries
-# *
-# !*.*
+*
+!*.*
